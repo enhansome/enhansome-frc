@@ -359,11 +359,11 @@
                 "id": 24655143,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-29T06:30:13Z",
-                "open_issues": 552,
+                "last_commit": "2026-12-01T02:47:41Z",
+                "open_issues": 542,
                 "owner": "wpilibsuite",
                 "repo": "allwpilib",
-                "stars": 1325,
+                "stars": 1326,
                 "topics": [
                   "cscore",
                   "hal",
@@ -556,11 +556,11 @@
                 "id": 24655143,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-29T06:30:13Z",
-                "open_issues": 552,
+                "last_commit": "2026-12-01T02:47:41Z",
+                "open_issues": 542,
                 "owner": "wpilibsuite",
                 "repo": "allwpilib",
-                "stars": 1325,
+                "stars": 1326,
                 "topics": [
                   "cscore",
                   "hal",
@@ -874,7 +874,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T21:53:03.663Z",
+    "last_updated": "2026-12-01T04:51:29.101Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of packages and resources regarding the FIRST Robotics Competition.",
