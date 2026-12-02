@@ -37,7 +37,7 @@
             "language": "Java",
             "license": "MIT",
             "last_commit": "2026-11-09T05:05:06Z",
-            "open_issues": 45,
+            "open_issues": 44,
             "owner": "wpilibsuite",
             "repo": "GradleRIO",
             "stars": 282,
@@ -359,11 +359,11 @@
                 "id": 24655143,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-01T02:47:41Z",
+                "last_commit": "2026-12-02T03:55:07Z",
                 "open_issues": 542,
                 "owner": "wpilibsuite",
                 "repo": "allwpilib",
-                "stars": 1326,
+                "stars": 1327,
                 "topics": [
                   "cscore",
                   "hal",
@@ -556,11 +556,11 @@
                 "id": 24655143,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-01T02:47:41Z",
+                "last_commit": "2026-12-02T03:55:07Z",
                 "open_issues": 542,
                 "owner": "wpilibsuite",
                 "repo": "allwpilib",
-                "stars": 1326,
+                "stars": 1327,
                 "topics": [
                   "cscore",
                   "hal",
@@ -874,7 +874,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T04:51:29.101Z",
+    "last_updated": "2026-12-02T12:34:24.975Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of packages and resources regarding the FIRST Robotics Competition.",
